@@ -8,7 +8,7 @@ import { getEntry } from "astro:content";
 import CallToAction from "@/partials/CallToAction.astro";
 
 const homepage = await getListPage("homepage", "-index");
-const { banner, overview, agenda, organizers, contact, participation, stickers } = homepage.data;
+const { banner, overview, agenda, organizers, contact, participation, stickers, survey } = homepage.data;
 const call_to_action = await getEntry("ctaSection", "call-to-action");
 ---
 
@@ -128,6 +128,19 @@ const call_to_action = await getEntry("ctaSection", "call-to-action");
 
   <!-- Community -->
   <CallToAction call_to_action={call_to_action} />
+
+  <section class="mb-16 md:mb-24" id="survey" aria-labelledby="survey-title">
+    <div class="container">
+      <div class="rounded-xl border border-border px-6 py-8 md:px-12 md:py-10 dark:border-darkmode-border">
+        <div class="max-w-3xl">
+          <h2 class="mb-4" id="survey-title">{survey.title}</h2>
+          <p class="mb-4 text-lg">{survey.description}</p>
+          <p class="mb-4 text-lg" set:html={markdownify(survey.outcome)} />
+          <p class="font-semibold">{survey.status}</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Overview -->
   <section

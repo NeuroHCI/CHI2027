@@ -114,6 +114,12 @@ const homepageCollection = defineCollection({
         })
       ),
     }),
+    survey: z.object({
+      title: z.string(),
+      description: z.string(),
+      outcome: z.string(),
+      status: z.string(),
+    }),
     participation: z.object({ enable: z.boolean(), title: z.string(), content: z.string(), note: z.string() }),
     stickers: z.object({ title: z.string(), content: z.string(), image: z.string(), caption: z.string(), image_alt: z.string() }),
     organizers: z.object({

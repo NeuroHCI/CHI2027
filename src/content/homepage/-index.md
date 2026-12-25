@@ -18,6 +18,11 @@ banner:
     enable: true
     label: CHI 2027 conference
     link: https://chi2027.acm.org/
+survey:
+  title: "NeuroHCI community survey"
+  description: "What NeuroHCI methods do you use, and which would you like to explore? Our short, optional survey will ask about both. You can also suggest relevant work by DOI, including your own. Everyone is welcome to contribute, including people who can't attend the meet-up."
+  outcome: "We'll share the findings here in a *State of NeuroHCI Practice Community Report* and publish an annotated collection of suggested work organized by method."
+  status: "Survey coming soon."
 overview:
   title: "About the meet-up"
   content: "The first NeuroHCI meet-up at CHI 2026 brought together nearly 100 participants. For 2027, we propose a follow-up focused on the methods and current work of the community. Through methodology mapping, small-group networking, and an informal exchange of work, participants will discuss how they study, measure, and design for brain, body, and interaction. The session will provide opportunities to compare approaches, discuss shared challenges, and identify possible collaborations. Researchers and practitioners at all career stages are welcome, including those new to NeuroHCI."

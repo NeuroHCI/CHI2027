@@ -22,6 +22,7 @@ survey:
   title: "NeuroHCI community survey"
   description: "What NeuroHCI methods do you use, and which would you like to explore? Our short, optional survey will ask about both. You can also suggest relevant work by DOI, including your own. Everyone is welcome to contribute, including people who can't attend the meet-up."
   outcome: "We'll share the findings here in a *State of NeuroHCI Practice Community Report* and publish an annotated collection of suggested work organized by method."
+  symposium: "The survey responses and meet-up discussions will also help shape the call for papers for a planned NeuroHCI symposium."
   status: "Survey coming soon."
 overview:
   title: "About the meet-up"
@@ -42,7 +43,7 @@ agenda:
       description: "Participants will informally share and experience current NeuroHCI work, including lightweight prototypes, sensing or stimulation systems, interaction demos, methodological tools, videos, and discussions. These demonstrations will serve as informal conversation prompts for discussing methods, experiences, and shared challenges."
     - time: 80–90 min
       title: Group Summary
-      description: "Participants will share one takeaway in the NeuroHCI Slack channel, optionally with an image: a method they encountered, something they learned, or a new connection. These posts will provide a starting point for continued discussion after the meet-up."
+      description: "Participants will share one takeaway in the NeuroHCI Slack channel, optionally with an image: a method they encountered, something they learned, or a new connection. These posts will provide a starting point for continued discussion after the meet-up. Organizers will also share the optional survey link."
 organizers:
   title: Organizers
   members:

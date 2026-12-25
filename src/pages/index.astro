@@ -96,6 +96,14 @@ const call_to_action = await getEntry("ctaSection", "call-to-action");
           <p set:html={markdownify(banner.content)} class="mb-8 text-lg" />
 
           <div class="flex flex-wrap justify-center gap-4 mb-10">
+            <a
+              class="btn btn-primary"
+              href={`${import.meta.env.BASE_URL}/neurohci-chi2027-proposal.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read proposal
+            </a>
             {
               banner.button?.enable && (
                 <a
@@ -136,6 +144,7 @@ const call_to_action = await getEntry("ctaSection", "call-to-action");
           <h2 class="mb-4" id="survey-title">{survey.title}</h2>
           <p class="mb-4 text-lg">{survey.description}</p>
           <p class="mb-4 text-lg" set:html={markdownify(survey.outcome)} />
+          <p class="mb-4 text-lg">{survey.symposium}</p>
           <p class="font-semibold">{survey.status}</p>
         </div>
       </div>

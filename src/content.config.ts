@@ -118,6 +118,7 @@ const homepageCollection = defineCollection({
       title: z.string(),
       description: z.string(),
       outcome: z.string(),
+      symposium: z.string(),
       status: z.string(),
     }),
     participation: z.object({ enable: z.boolean(), title: z.string(), content: z.string(), note: z.string() }),
